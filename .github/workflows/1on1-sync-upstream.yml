@@ -41,7 +41,7 @@ jobs:
   check:
     name: Replay and check
     # Never run in upstream or in anyone else's fork of this repository.
-    if: github.repository == '1on1-Piano/flutter-webrtc'
+    if: github.repository == 'VPLLLC/flutter-webrtc'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:
@@ -143,7 +143,7 @@ jobs:
     name: Open a PR or issue
     needs: check
     if: >-
-      !cancelled() && github.repository == '1on1-Piano/flutter-webrtc' &&
+      !cancelled() && github.repository == 'VPLLLC/flutter-webrtc' &&
       needs.check.outputs.status != 'up-to-date' && needs.check.outputs.status != 'already-proposed'
     runs-on: ubuntu-24.04
     timeout-minutes: 15

@@ -227,7 +227,7 @@ The app depends on the fork through a git dependency in `app/pubspec.yaml`:
 ```yaml
 flutter_webrtc:
   git:
-    url: https://github.com/1on1-Piano/flutter-webrtc.git
+    url: https://github.com/VPLLLC/flutter-webrtc.git
     ref: v1.6.3-1on1.1
 ```
 
